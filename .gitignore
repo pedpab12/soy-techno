@@ -1,0 +1,32 @@
+# WordPress core
+wp-admin/
+wp-includes/
+wp-*.php
+xmlrpc.php
+
+# Configuración local
+wp-config.php
+.env
+*.local.sql
+
+# Uploads y logs
+wp-content/uploads/
+wp-content/wc-logs/
+wp-content/cache/
+wp-content/upgrade/
+*.log
+
+# Plugins de repositorio (se instalan con WP CLI)
+wp-content/plugins/akismet/
+wp-content/plugins/woocommerce/
+wp-content/plugins/elementor/
+wp-content/plugins/advanced-custom-fields/
+
+# Temas por defecto
+wp-content/themes/twentytwenty*/
+wp-content/themes/twentytwentyfour/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+node_modules/
